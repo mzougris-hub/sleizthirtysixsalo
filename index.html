@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sleiz Thirty Six Salon</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #f5f1eb;
+        font-family: 'Inter', sans-serif;
+        color: #111;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    /* subtle background pattern */
+    body::before {
+        content: "36 36 36 36 36 36";
+        position: absolute;
+        font-size: 120px;
+        color: rgba(0,0,0,0.03);
+        transform: rotate(-25deg);
+        white-space: nowrap;
+    }
+
+    .container {
+        text-align: center;
+        z-index: 1;
+    }
+
+    h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 42px;
+        letter-spacing: 2px;
+        margin-bottom: 60px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .btn {
+        width: 260px;
+        padding: 14px;
+        border: 1px solid #000;
+        border-radius: 12px;
+        text-decoration: none;
+        color: #000;
+        font-size: 15px;
+        transition: all 0.3s ease;
+        background: transparent;
+    }
+
+    .btn:hover {
+        background: #000;
+        color: #fff;
+        transform: scale(1.05);
+    }
+
+    /* barber poles */
+    .pole {
+        position: absolute;
+        width: 12px;
+        height: 180px;
+        background: repeating-linear-gradient(
+            45deg,
+            #000,
+            #000 10px,
+            #fff 10px,
+            #fff 20px
+        );
+        opacity: 0.08;
+    }
+
+    .pole.left {
+        left: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .pole.right {
+        right: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="pole left"></div>
+<div class="pole right"></div>
+
+<div class="container">
+    <h1>SLEIZTHIRTYSIXSALON</h1>
+
+    <div class="buttons">
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJXzsXK0ejoRQR03mLhV-htk8" target="_blank">
+            Αξιολογήστε μας στο Google
+        </a>
+
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJXzsXK0ejoRQR03mLhV-htk8" target="_blank">
+            Βρείτε μας στο Instagram
+        </a>
+
+        <a class="btn" href="https://www.ebarber.gr/barbershops/sleizthirtysixsalon?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadJucdghLrly0RcXutLJjd1bH0dcVG9MDgDn0cAIs2HOhssFLR5Q5BcuRc-Ew_aem_KaornWlJO1OVbB-3__rPbw" target="_blank">
+            Κλείστε το επόμενο σας ραντεβού
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
